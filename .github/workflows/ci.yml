@@ -7,10 +7,12 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # 06:00 UTC every day — keeps the Allure dashboard "fresh" so it
-    # never reads "last run 23 days ago". GitHub disables scheduled
-    # workflows after 60 days of repo inactivity; a single commit resets it.
-    - cron: "0 6 * * *"
+    # Every 6h — keeps the Allure dashboard and the profile badge fresh so
+    # they never read "last run N days ago". GitHub cron is best-effort (it
+    # can lag or skip a slot under load), so a tight interval absorbs misses.
+    # Scheduled workflows are disabled after 60 days of repo inactivity; our
+    # frequent commits keep it alive. Public repo → Actions minutes are free.
+    - cron: "0 */6 * * *"
 
 permissions:
   contents: read
