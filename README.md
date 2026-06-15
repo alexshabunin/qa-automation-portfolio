@@ -268,6 +268,6 @@ cd ui-vedro   && make test
 
 <div align="center"><sub>
 
-[alexshabunin.com](https://alexshabunin.com) · [@waytoalex](https://t.me/waytoalex) · MIT
+[alexshabunin.com](https://alexshabunin.com) · [Telegram](https://t.me/qa_shabunin) · MIT
 
 </sub></div>
